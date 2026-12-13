@@ -1,0 +1,6 @@
+{
+  "name": "My Little Companion",
+  "description": "Trò chơi nuôi thú cưng ảo dành cho nhân viên công ty — chăm sóc thú cưng, cửa hàng vật phẩm, nhiệm vụ hằng ngày, kết nối đồng nghiệp và bảng xếp hạng.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
